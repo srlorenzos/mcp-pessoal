@@ -1,0 +1,33 @@
+{
+  "name": "mcp-pessoal",
+  "version": "1.0.0",
+  "description": "Servidor MCP que junta Google Calendar, TickTick e Organizze em ferramentas únicas para o Claude.",
+  "type": "module",
+  "bin": {
+    "mcp-pessoal": "src/index.js"
+  },
+  "files": [
+    "src"
+  ],
+  "scripts": {
+    "start": "node --env-file-if-exists=.env src/index.js",
+    "autorizar": "node scripts/autorizar.js",
+    "test": "node --test"
+  },
+  "keywords": [
+    "mcp",
+    "claude",
+    "google-calendar",
+    "ticktick",
+    "organizze"
+  ],
+  "author": "Eduardo Lorenzo (https://github.com/srlorenzos)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.1",
+    "zod": "^4.6.5"
+  }
+}
