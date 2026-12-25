@@ -36,7 +36,7 @@ Escopo pedido: `https://www.googleapis.com/auth/calendar.events` (ler e criar ev
 
 ### TickTick
 
-1. Crie um app em [developer.ticktick.com](https://developer.ticktick.com/manage) com o redirecionamento `http://localhost:8765/callback`.
+1. Crie um app em [developer.ticktick.com](https://developer.ticktick.com) com o redirecionamento `http://localhost:8765/callback`.
 2. Coloque `TICKTICK_CLIENT_ID` e `TICKTICK_CLIENT_SECRET` no `.env`.
 3. Rode `npm run autorizar -- ticktick` e copie o `TICKTICK_TOKEN` impresso.
 
